@@ -1,0 +1,82 @@
+/* Center Dashboard Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th {
+    background: #007bff;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Status Badges */
+span {
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+span[style*="orange"] {
+    background: #fff3cd;
+    color: #856404;
+}
+
+span[style*="green"] {
+    background: #d4edda;
+    color: #155724;
+}
+
+span[style*="red"] {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Buttons */
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 2px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
